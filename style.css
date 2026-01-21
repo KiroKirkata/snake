@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #222;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    margin: 10px;
+}
+
+#controls {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#score {
+    margin: 10px;
+    font-size: 18px;
+}
+
+#game {
+    width: 400px;
+    height: 400px;
+    background: #111;
+    border: 3px solid #0f0;
+    position: relative;
+    overflow: hidden;
+}
+
+.snake {
+    width: 20px;
+    height: 20px;
+    background: lime;
+    position: absolute;
+    cursor: grab;
+    transition: 0.1s;
+}
+
+.head {
+    background: yellow;
+}
+
+.food {
+    width: 20px;
+    height: 20px;
+    background: red;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.active {
+    outline: 2px solid cyan;
+}
